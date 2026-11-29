@@ -331,9 +331,6 @@ APIs & Integrations        Hardware / Software Integration
 </p>
 
 <br/>
-
----
-
 <!-- GITHUB CONTRIBUTION SNAKE -->
 <div align="center">
   <picture>
